@@ -1,0 +1,54 @@
+{
+  "github": "Duke486",
+  "anilist_id": 5123998,
+  "anilist_username": "Duke486",
+  "email": "duke_desu@proton.me",
+  "projects": [
+    {
+      "name": "PixAP",
+      "description": "专为 Apple 打造的原生第三方 Pixiv 客户端，支持 iPhone、iPad 与 Mac，采用 Liquid Glass 设计。"
+    },
+    {
+      "name": "Taleqube",
+      "description": "电影、剧集、动漫、漫画与轻小说的原生收藏与记录工具，采用 Liquid Glass 设计。"
+    },
+    {
+      "name": "Web-Dev-Beginner",
+      "description": "从前端到后端，整理 Web 开发的快速入门路径与动手实验。"
+    },
+    {
+      "name": "MiruEX",
+      "description": "Meta Quest 原生空间观影客户端，支持 Emby、WebDAV 海报墙、302 STRM 与 ASS 字幕。"
+    }
+  ],
+  "community": "camera-2018/hdu-cs-wiki",
+  "watching_limit": 4,
+  "reading_limit": 4,
+  "character_limit": 10,
+  "hidden_languages": [
+    "Python"
+  ],
+  "themes": {
+    "light": {
+      "background": "F6FCFE",
+      "end": "E1F8F0",
+      "ink": "173D50",
+      "muted": "4C6F7B",
+      "blue": "087DAA",
+      "mint": "138C7E",
+      "line": "BDDFE6"
+    },
+    "dark": {
+      "background": "102632",
+      "end": "153F3A",
+      "ink": "E8F8FC",
+      "muted": "AACBD3",
+      "blue": "82D9F7",
+      "mint": "77E4CC",
+      "line": "305761"
+    }
+  },
+  "excluded_character_ids": [
+    33221
+  ]
+}

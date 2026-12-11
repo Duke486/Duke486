@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="40" viewBox="0 0 280 40" role="img" aria-label="Projects">
+<title>Projects</title><defs><linearGradient id="wash" x2="1" y2="1"><stop stop-color="#102632"/><stop offset="1" stop-color="#153F3A"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei','Noto Sans CJK JP',sans-serif}</style>
+
+<rect x="0" y="5" width="30" height="30" rx="10" fill="#1E3C40" stroke="#9EE4DA" stroke-opacity=".3"/><path d="M11 14l-5 6 5 6m8-12 5 6-5 6m-3-14-3 16" fill="none" stroke="#9EE4DA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><text x="40" y="27" font-size="19.5" font-weight="700" fill="#E8F8FC" text-anchor="start">Projects</text><rect x="130" y="19" width="20" height="4" rx="2" fill="#9EE4DA" opacity=".45"/><circle cx="156" cy="21" r="2.2" fill="#9EE4DA" opacity=".55"/></svg>
