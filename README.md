@@ -57,7 +57,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-github.dark.svg?v=50e77f87be78"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-github.light.svg?v=f7d34605d7dc" alt="GitHub" width="280" align="top"></picture>
 
 <p>
-<a href="https://github.com/Duke486"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.dark.svg?v=378509880a12"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.light.svg?v=7a5e4f8078bb" alt="Duke486 的 GitHub 统计" width="392" align="top"></picture></a>
+<a href="https://github.com/Duke486"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.dark.svg?v=8476eef338b9"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.light.svg?v=071b6f4294c6" alt="Duke486 的 GitHub 统计" width="392" align="top"></picture></a>
 <a href="https://github.com/Duke486?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/languages.dark.svg?v=bd64fb534f9f"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/languages.light.svg?v=468740761fc3" alt="公开仓库语言分布，隐藏 Python" width="392" align="top"></picture></a>
 </p>
 
