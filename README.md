@@ -20,7 +20,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-community.dark.svg?v=865b9df093b5"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-community.light.svg?v=1731b8d144a5" alt="Community" width="280" align="top"></picture>
 
-<a href="https://github.com/camera-2018/hdu-cs-wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.dark.svg?v=0e7a67368792"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.light.svg?v=741f003b61d1" alt="社区贡献：camera-2018 / hdu-cs-wiki" width="392" align="top"></picture></a>
+<a href="https://github.com/camera-2018/hdu-cs-wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.dark.svg?v=34fa2cf2cc22"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.light.svg?v=03af32449651" alt="社区贡献：camera-2018 / hdu-cs-wiki" width="392" align="top"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-watching.dark.svg?v=1c0cc26f95a6"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-watching.light.svg?v=b4c46779bc87" alt="Anime updates" width="280" align="top"></picture>
 
