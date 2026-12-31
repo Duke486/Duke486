@@ -20,7 +20,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-community.dark.svg?v=865b9df093b5"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-community.light.svg?v=1731b8d144a5" alt="Community" width="280" align="top"></picture>
 
-<a href="https://github.com/camera-2018/hdu-cs-wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.dark.svg?v=d4effe70becf"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.light.svg?v=0b29687b3dcb" alt="社区贡献：camera-2018 / hdu-cs-wiki" width="392" align="top"></picture></a>
+<a href="https://github.com/camera-2018/hdu-cs-wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.dark.svg?v=207cf25029f9"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/hdu-cs-wiki.light.svg?v=5c36454a699c" alt="社区贡献：camera-2018 / hdu-cs-wiki" width="392" align="top"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-watching.dark.svg?v=1c0cc26f95a6"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-watching.light.svg?v=b4c46779bc87" alt="Anime updates" width="280" align="top"></picture>
 
@@ -57,7 +57,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-github.dark.svg?v=50e77f87be78"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/design/section-github.light.svg?v=f7d34605d7dc" alt="GitHub" width="280" align="top"></picture>
 
 <p>
-<a href="https://github.com/Duke486"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.dark.svg?v=5f237e326286"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.light.svg?v=330b05bc1b1a" alt="Duke486 的 GitHub 统计" width="392" align="top"></picture></a>
-<a href="https://github.com/Duke486?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/languages.dark.svg?v=bd0de18c5596"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/languages.light.svg?v=e879cb8224d1" alt="公开仓库语言分布，隐藏 Python" width="392" align="top"></picture></a>
+<a href="https://github.com/Duke486"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.dark.svg?v=d662de589543"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/stats.light.svg?v=923835d5f2a5" alt="Duke486 的 GitHub 统计" width="392" align="top"></picture></a>
+<a href="https://github.com/Duke486?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/languages.dark.svg?v=e003fdf1692a"><img src="https://raw.githubusercontent.com/Duke486/Duke486/main/assets/github/languages.light.svg?v=e7fe63bca093" alt="公开仓库语言分布，隐藏 Python" width="392" align="top"></picture></a>
 </p>
 
